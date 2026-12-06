@@ -236,7 +236,6 @@ La clasificación debe realizarse utilizando la información disponible en:
 - AGENTS.md
 - Project Brief
 - sdd.instructions.md
-- copilot-instructions.md
 - cualquier otro artefacto de gobierno relevante
 
 Si existe duda razonable sobre la naturaleza del repositorio, debe asumir Foundation y solicitar confirmación explícita antes de crear instancias reales de artefactos.

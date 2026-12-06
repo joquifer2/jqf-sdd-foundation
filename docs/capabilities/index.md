@@ -12,6 +12,8 @@ No es una specification normativa, no sustituye los expedientes de capacidad y n
 
 ## Catalogo
 
+- [Contrato operativo de ejecutores](executor-operating-contract/incremento.md), validación EOC-03.
+
 | Capacidad | Estado | SDD Mode | Documentos principales | Specs principales | Siguiente paso valido |
 | --- | --- | --- | --- | --- | --- |
 | SDD Modes | Baseline cerrado / normalized first wave | SDD Full | `docs/capabilities/sdd-modes/project_brief.md`; `docs/capabilities/sdd-modes/context_refs.md`; `docs/capabilities/sdd-modes/tasks.md`; `docs/capabilities/sdd-modes/sdd_readiness_assessment.md` | `specs/capabilities/sdd-modes/spec-001-sdd-modes.md`; `specs/capabilities/sdd-modes/arch-001-sdd-modes.md` | Rutas legacy conservadas como stubs; Architecture canonica normalizada por DEV-RPN-010 con stub legacy en ruta original. |

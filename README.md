@@ -9,7 +9,7 @@
 - **Para consultar las reglas canónicas:** [instrucciones SDD](.github/instructions/sdd.instructions.md) y [glosario](docs/glosario_terminos.md).
 - **Para integrar y cerrar desarrollos:** [protocolo de integración y cierre](.github/instructions/sdd.instructions.md#13-protocolo-de-integracion-y-cierre-de-desarrollos), con aislamiento de concurrencia, autorización y evidencia proporcional.
 - **Para encontrar especificaciones y expedientes:** [índice de capacidades](docs/capabilities/index.md) e [índice de especificaciones](specs/capabilities/index.md).
-- **Para trabajar con agentes:** [AGENTS.md](AGENTS.md), [definiciones de agentes](.github/agents/) y [adaptadores de Codex](.codex/agents/).
+- **Para trabajar con Codex y Claude Code:** [AGENTS.md](AGENTS.md) es la entrada común. [CLAUDE.md](CLAUDE.md) importa esa entrada para Claude Code.
 - **Para consultar el histórico técnico:** utiliza los expedientes de capacidad, sus evidencias y cierres; este README es una orientación, no una segunda fuente de reglas.
 
 La documentación detallada y el catálogo de capacidades se mantienen a continuación.
@@ -92,7 +92,7 @@ JQF SDD Foundation proporciona una estructura común para evitar estos problemas
 * Documentation Agent ✓
 * QA Gate Agent ✓
 * Implementation Agent ✓
-* GitHub Workflow Agent ✓
+* GitHub Workflow Agent (previsto)
 
 ### Skills reutilizables (Actuales)
 
@@ -112,7 +112,6 @@ JQF SDD Foundation proporciona una estructura común para evitar estos problemas
 * System Overview Template ✓
 * Client Context Document (CCD) Template ✓
 * Contracts Template ✓
-* Copilot Instructions Template ✓
 * Data Lineage Template ✓
 * Legacy Procedure Template ✓
 * Retrospective Spec Template ✓
@@ -234,6 +233,7 @@ Closed / Active, segun aplique
 
 ```text
 AGENTS.md
+CLAUDE.md
 README.md
 
 .codex/
@@ -242,12 +242,11 @@ README.md
 .github/
 ├── agents/                    # Agentes metodológicos definidos
 ├── instructions/              # Instrucciones SDD y gobierno
-├── prompts/                   # Prompts reutilizables
-├── copilot-instructions.md    # Instrucciones de Copilot
 └── skills/                    # Skills metodológicas y de discovery
 
 docs/
 ├── capabilities/              # Expedientes documentales por capacidad
+├── iniciar-proyecto-sdd.md     # Guía de arranque para ejecutores
 ├── glosario_terminos.md       # Glosario SDD
 └── templates/                 # Plantillas reutilizables
 
