@@ -10,6 +10,8 @@ Es solo un catalogo. No redefine alcance, requisitos, arquitectura, readiness ni
 
 ## Specifications y architectures
 
+- [Contrato operativo de ejecutores](executor-operating-contract/spec-001-executor-operating-contract.md), propuesta.
+
 | Capacidad | Artefacto | Tipo | Estado | Funcion |
 | --- | --- | --- | --- | --- |
 | SDD Modes | `specs/capabilities/sdd-modes/spec-001-sdd-modes.md` | Specification | Final / normalized first wave | Contexto de baseline cerrado para SDD Modes; ruta legacy preservada como stub. |

@@ -1,5 +1,13 @@
 # AGENTS.md
 
+## Inicio de trabajo
+
+Este es el punto de entrada común de JQF SDD Foundation. Para empezar, consulta las [instrucciones SDD](.github/instructions/sdd.instructions.md) y el [índice de capacidades](docs/capabilities/index.md). Carga las referencias de contexto de la capacidad correspondiente antes de actuar. La [guía de arranque](docs/iniciar-proyecto-sdd.md) orienta la primera sesión de un proyecto.
+
+Las [definiciones metodológicas](.github/agents/README.md) y las [skills reutilizables](.github/skills/README.md) se consultan según la tarea. Los [gates](gates/) y el mandato vigente determinan las transiciones aplicables.
+
+Codex carga este archivo como guía de repositorio. Claude Code lo importa desde [CLAUDE.md](CLAUDE.md). Ambos usan las mismas fuentes metodológicas.
+
 ## Propósito
 
 Este documento describe los agentes metodológicos que forman parte de JQF SDD Foundation.
@@ -140,7 +148,7 @@ Responsables de mantener trazabilidad entre documentación y repositorio.
 | QA Gate Agent         | Validar readiness y cumplimiento de criterios de fase            |
 | Consolidation Agent   | Preparar y reportar consolidaciones documentales, baseline, deuda residual y puntos de reentrada sin aprobar gates ni ejecutar cambios fisicos |
 | Implementation Agent  | Supervisar la transición controlada hacia Development            |
-| GitHub Workflow Agent | Gestionar trazabilidad entre documentación, issues y repositorio |
+| GitHub Workflow Agent | Previsto para gestionar trazabilidad entre documentación, issues y repositorio |
 
 ---
 
@@ -217,7 +225,7 @@ Ejemplos:
 
 Los agentes operativos no forman parte de esta Foundation.
 
-Deben documentarse dentro del repositorio correspondiente.
+Deben documentarse dentro del repositorio correspondiente. Cada proyecto puede enlazar en su `AGENTS.md` el catálogo o las definiciones de sus agentes, las capacidades y sus procedimientos. La [plantilla de AGENTS.md](docs/templates/AGENTS.template.md) muestra los puntos de extensión.
 
 ---
 
