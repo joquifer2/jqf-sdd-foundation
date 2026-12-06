@@ -1,6 +1,6 @@
 # SPEC-001 — Contrato operativo de ejecutores
 
-**Estado:** propuesta para el incremento descrito en el [Project Brief](../../../docs/capabilities/executor-operating-contract/incremento.md#project-brief).
+**Estado:** contrato aprobado por decisión humana registrada en el [Project Brief](../../../docs/capabilities/executor-operating-contract/incremento.md#project-brief).
 
 ## Contrato
 

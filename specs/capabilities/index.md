@@ -10,7 +10,7 @@ Es solo un catalogo. No redefine alcance, requisitos, arquitectura, readiness ni
 
 ## Specifications y architectures
 
-- [Contrato operativo de ejecutores](executor-operating-contract/spec-001-executor-operating-contract.md), propuesta.
+- [Contrato operativo de ejecutores](executor-operating-contract/spec-001-executor-operating-contract.md), contrato aprobado.
 
 | Capacidad | Artefacto | Tipo | Estado | Funcion |
 | --- | --- | --- | --- | --- |

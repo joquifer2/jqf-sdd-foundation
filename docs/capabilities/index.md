@@ -12,7 +12,7 @@ No es una specification normativa, no sustituye los expedientes de capacidad y n
 
 ## Catalogo
 
-- [Contrato operativo de ejecutores](executor-operating-contract/incremento.md), en Specification / Structure.
+- [Contrato operativo de ejecutores](executor-operating-contract/incremento.md), validación EOC-03.
 
 | Capacidad | Estado | SDD Mode | Documentos principales | Specs principales | Siguiente paso valido |
 | --- | --- | --- | --- | --- | --- |
